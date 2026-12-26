@@ -250,7 +250,7 @@ dd {
 }
 .home h1 {
   color: #fdf9ee;
-  font-size: clamp(3.25rem, 17vw, 6rem);
+  font-size: clamp(2.5rem, 15.5vw, 6rem);
   font-weight: 800;
   line-height: 0.95;
   -webkit-text-stroke: 9px var(--ink);
