@@ -240,12 +240,6 @@ dd {
     transform: translateY(85%);
   }
 }
-.lead {
-  margin-top: 1.25rem;
-}
-.lead h2 {
-  padding-bottom: 5rem;
-}
 .home {
   display: grid;
   align-content: center;
@@ -285,8 +279,5 @@ dd {
   .peek,
   .hooves {
     display: none;
-  }
-  .lead h2 {
-    padding: 0;
   }
 }

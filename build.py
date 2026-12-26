@@ -52,10 +52,9 @@ def policy():
     head, *sections = re.split(r'^## ', (ROOT / 'policy.md').read_text(encoding='utf8'), flags=re.M)
     title, note = head.removeprefix('# ').split('\n', 1)
     out = [f'<header>{BACK}<h1>{title}</h1></header>', f'<div class="note">{blocks(note)}</div>']
-    for i, section in enumerate(sections):
+    for section in sections:
         name, text = section.split('\n', 1)
-        first = i == 0
-        out.append(f'<section{" class=lead" if first else ""}>\n<h2>{inline(name)}</h2>\n<div class="card">{SHEEP if first else ""}\n{blocks(text)}\n</div>\n</section>')
+        out.append(f'<section>\n<h2>{inline(name)}</h2>\n<div class="card">\n{blocks(text)}\n</div>\n</section>')
     page('privacy/index.html', 'Sheep Sort privacy policy', 'policy', '\n'.join(out))
 
 

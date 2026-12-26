@@ -10,57 +10,60 @@
 <link rel="stylesheet" href="/style.css">
 <main class="policy">
 <header><a class="back" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12.2C15 11.7 10 12 5 12M11.5 5.2C9.5 7.6 7.2 9.8 4.8 12C7.3 14 9.7 16.3 11.8 18.9"/></svg></a><h1>Privacy policy</h1></header>
-<div class="note"><p><strong>Draft, not in force yet.</strong> The game is not out. A contact address will be added here before it is.</p></div>
-<section class=lead>
+<div class="note"><p>Last updated: 26 December 2026</p></div>
+<section>
 <h2>Short version</h2>
-<div class="card"><div class="peek" aria-hidden="true"><img src="/sheep.svg" alt=""></div><img class="hooves" src="/hooves.svg" alt="" aria-hidden="true">
-<p>Sheep Sort has no account, no ads and no email sign-up. If you say yes on the first screen, the game sends a small amount of play data under a random id. If you say no, it sends none. Only say yes if you are 16 or older.</p>
+<div class="card">
+<p>Sheep Sort has no account, no ads and no email sign-up. The first time you open it, the game asks if you want to share play data. If you press "Share", it sends a small amount of play data under a random ID. If you press "No thanks", it sends nothing. Only share if you're 16 or older.</p>
 </div>
 </section>
 <section>
 <h2>Who we are</h2>
 <div class="card">
-<p>Sheep Sort is made by Pedro Morim, in Portugal. Contact: to be added before release. We decide what data the game collects and why, so we are the controller.</p>
+<p>Sheep Sort is made by Pedro Morim, in Portugal. In this policy, "we" means Pedro Morim, who decides what data the game collects and why. The law calls that the controller.</p>
+<p>A contact email will be here before the game is released.</p>
 </div>
 </section>
 <section>
-<h2>What we collect, and only if you say yes</h2>
+<h2>What we collect, and only if you share</h2>
 <div class="card">
 <dl>
-<div><dt>A random install id, made on your device</dt><dd>To tell sessions from one install apart, for example to see whether players come back</dd></div>
-<div><dt>Platform (web, desktop, iOS), app version, edition (demo or full)</dt><dd>To compare versions</dd></div>
-<div><dt>Counters such as score, playtime, number of runs and sheep sorted or missed</dt><dd>To balance the game</dd></div>
-<div><dt>A load failure id, up to 3 times a session</dt><dd>To find broken content</dd></div>
+<div><dt>A random ID, made on your device</dt><dd>To tell one player's sessions from another's, for example to see whether players come back</dd></div>
+<div><dt>Your scores, how long you play, how many runs you play and how each one ends, and how many sheep you sort or miss and lives you win back</dt><dd>To balance the game</dd></div>
+<div><dt>Your platform (web, Windows, macOS or Linux), the game's version, and whether it's the demo or the full game</dt><dd>To compare versions</dd></div>
+<div><dt>The type of any game file that fails to load, up to 3 times a session</dt><dd>To find broken content</dd></div>
+<div><dt>A crash report</dt><dd>To fix crashes</dd></div>
 </dl>
-<p>The events are <code>first_open</code>, <code>onboarding_step</code>, <code>run_end</code>, <code>run_abandoned</code>, <code>session_end</code>, <code>load_failed</code> and a crash report. A session sends about 2 to 4 of them. Nothing is sent during a run. All but the crash report hold only the fields above, no free text.</p>
-<p>If the game crashes, it saves a report on your device and sends it the next time you open the game, at most one per launch. The report holds the error message the code wrote and the names of up to 8 functions, with file paths and your user name removed. It is saved only while you have said yes, and saying no deletes it.</p>
+<p>Each item also carries the time it happened. The game usually sends 2 to 4 of them a session, and nothing during a run.</p>
+<p>If the game crashes, it saves a report on your device and sends it the next time you open the game, one report at most. The report holds the error message and the names of up to 8 functions in the game's code. File paths and your computer's user name are taken out first. The game only saves a report while you're sharing, and turning sharing off deletes it.</p>
 </div>
 </section>
 <section>
-<h2>What we do not collect</h2>
+<h2>What we don't collect</h2>
 <div class="card">
-<p>No name, email, account, phone number, advertising id, device model, contact list, precise location or free text you type. We do not build profiles of people, and we do not sell data.</p>
-<p>We use the random id only to run and balance this game: to find crashes and broken content, to see where the game is too hard, to compare versions and to see whether players come back. We never use it to contact anyone, to show ads or to follow anyone into another app or website. The id exists only inside this game, and no other data is matched with it.</p>
+<p>We don't collect your name, email, phone number, contacts, exact location, device model, advertising ID or anything you type. We don't build a profile of you, and we don't sell data.</p>
+<p>The random ID exists only inside this game, and we don't match it with any other data. We never use it to contact you, show you ads or follow you into another app or website.</p>
 </div>
 </section>
 <section>
-<h2>Network address</h2>
+<h2>Your IP address</h2>
 <div class="card">
-<p>Your device's IP address reaches our analytics provider when the game sends data, because that is how the internet works. We tell the provider to discard it before storing the event, and we turn off its location lookup from the IP address.</p>
+<p>Your device's IP address reaches PostHog, the company that stores the data for us, whenever the game sends something. That is how the internet works. PostHog is set to throw the address away before it stores the data, and not to look up your location from it.</p>
 </div>
 </section>
 <section>
-<h2>Who processes it</h2>
+<h2>Who stores it</h2>
 <div class="card">
-<p>PostHog, on its EU cloud (servers in Frankfurt, Germany, host <code>eu.i.posthog.com</code>). PostHog will act as our processor under a data processing agreement, signed before release. PostHog lists its own sub-processors in that agreement.</p>
+<p>PostHog stores the data for us on servers in Frankfurt, Germany.</p>
+<p>Some of PostHog's staff and suppliers are outside the EU and may have access to it from there, for example to give support. EU law allows that only with safeguards. PostHog relies on countries the EU has approved, on the EU-US Data Privacy Framework, or on the EU's standard contract clauses. Its suppliers are listed at <a href="https://posthog.com/subprocessors">posthog.com/subprocessors</a>.</p>
 </div>
 </section>
 <section>
-<h2>How long it is kept</h2>
+<h2>How long we keep it</h2>
 <div class="card">
 <ul>
-<li>On your device, unsent events wait in a queue of at most 1000 events and are deleted when you turn sharing off or after they are sent.</li>
-<li>At PostHog, events are kept for 12 months, so we can compare a version with the one a year before, and are then deleted. PostHog's documentation says deleted data stays in PostHog backups for about two more weeks. Source: <a href="https://posthog.com/docs/data/events-retention">posthog.com/docs/data/events-retention</a> and <a href="https://posthog.com/docs/privacy/data-storage">posthog.com/docs/privacy/data-storage</a>.</li>
+<li><strong>On your device.</strong> Data waiting to be sent is deleted once it's sent, or when you turn sharing off.</li>
+<li><strong>At PostHog.</strong> We keep data for 12 months, so we can compare a version with the one from a year before. PostHog then deletes it, and its backups can hold a copy for about two more weeks.</li>
 </ul>
 </div>
 </section>
@@ -68,37 +71,43 @@
 <h2>Your choices</h2>
 <div class="card">
 <ul>
-<li><strong>Say no</strong> on the first screen. Nothing is queued or sent.</li>
-<li><strong>Change your mind</strong> in Settings, then Privacy. Turning sharing off stops sending and deletes anything not yet sent.</li>
-<li><strong>Reset your id</strong> in Settings, then Privacy. A new random id replaces the old one, so later data no longer links to the earlier data.</li>
-<li><strong>Delete what the game stored on your device</strong> in Settings, then Privacy, with "Delete all data", when you opened Settings from the main menu. It removes your best score, settings, sharing choice, install id and unsent data. It does not remove data already sent, and it erases the id you would need to ask for that, so note the id first.</li>
-<li><strong>Ask us to delete data</strong> about you. Because we cannot tell who an install id belongs to, tell us your id (the Privacy screen in Settings shows it) and write to the contact address above. If the id is not shown to you, we may not be able to find your data.</li>
+<li><strong>Say no.</strong> Press "No thanks" and the game sends nothing. It plays the same either way.</li>
+<li><strong>Change your mind.</strong> In Settings, under Privacy, turn "Share play data" on or off. Turning it off also deletes anything not yet sent.</li>
+<li><strong>Get a new ID.</strong> In Settings, under Privacy, press "Reset ID". Later data won't be linked to earlier data.</li>
+<li><strong>Delete what's on your device.</strong> In Settings, under Privacy, press "Delete all data". The button is there when you open Settings from the main menu. It deletes your best score, your settings, your ID and anything not yet sent, but not what was already sent. Copy your ID first if you want us to delete that too.</li>
+<li><strong>Ask us to delete what was sent.</strong> Write to the address under "Who we are" and include your ID, which is in Settings, under Privacy. Without the ID we can't tell which data is yours.</li>
 </ul>
-<p>If the GDPR applies to you, you can ask for a copy of your data, have it corrected, deleted or limited, get it in a file you can take elsewhere, and withdraw your consent. We answer within a month. You can also complain to a data protection authority. Ours is the CNPD in Portugal, at <a href="https://www.cnpd.pt">www.cnpd.pt</a>.</p>
 </div>
 </section>
 <section>
-<h2>Legal basis</h2>
+<h2>Your rights</h2>
 <div class="card">
-<p>Your consent (GDPR Article 6(1)(a)), given on the first screen and in Settings, and the same consent for storing an id on your device under ePrivacy rules. You can withdraw it at any time. That does not undo what was sent while you had said yes. You never have to share, and the game plays the same either way.</p>
+<p>You can ask us for a copy of your data, in a file you can take elsewhere. You can ask us to correct it, delete it or limit how we use it. Write to the address under "Who we are" with your ID, and we'll answer within a month.</p>
+<p>You can also complain to the data protection authority where you live. Ours is the CNPD in Portugal, at <a href="https://www.cnpd.pt">www.cnpd.pt</a>.</p>
+</div>
+</section>
+<section>
+<h2>Why the law allows this</h2>
+<div class="card">
+<p>We collect play data, and keep the ID on your device, only with your consent (GDPR Article 6(1)(a) and the EU's ePrivacy rules). You can take it back at any time in Settings, under Privacy. That doesn't change what was lawful before you did.</p>
 </div>
 </section>
 <section>
 <h2>Children</h2>
 <div class="card">
-<p>The game is meant for people 13 and older, and only people 16 and older may share play data. We do not knowingly collect data from anyone younger. If you think someone under 16 sent us data, write to the contact address above with the id from Settings, under Privacy, and we will delete it.</p>
+<p>The game is for people of 13 and older, and only people of 16 and older may share play data. If you think someone younger shared data with us, write to the address under "Who we are" with the ID from their Settings, under Privacy, and we'll delete it.</p>
 </div>
 </section>
 <section>
-<h2>Where we run</h2>
+<h2>Where you get the game</h2>
 <div class="card">
-<p>The web version runs on itch.io, and the desktop and iOS versions are downloaded from itch.io and the App Store. Those stores have their own privacy policies, and we do not control them.</p>
+<p>You play or download Sheep Sort on itch.io, which has its own privacy policy at <a href="https://itch.io/docs/legal/privacy-policy">itch.io/docs/legal/privacy-policy</a>. We don't control what itch.io collects.</p>
 </div>
 </section>
 <section>
 <h2>Changes</h2>
 <div class="card">
-<p>We will change this policy before the game collects anything new. The date at the top shows the latest version.</p>
+<p>We'll update this page before the game collects anything new. The date at the top is the date of the latest version.</p>
 </div>
 </section>
 </main>
