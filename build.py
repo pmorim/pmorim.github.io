@@ -55,10 +55,10 @@ def policy():
     for section in sections:
         name, text = section.split('\n', 1)
         out.append(f'<section>\n<h2>{inline(name)}</h2>\n<div class="card">\n{blocks(text)}\n</div>\n</section>')
-    page('privacy/index.html', 'Wooly Meadows privacy policy', 'policy', '\n'.join(out))
+    page('privacy/index.html', 'Sheep Sort privacy policy', 'policy', '\n'.join(out))
 
 
 policy()
-page('index.html', 'Wooly Meadows - Cozy Sheep Sorter', 'home', f'''<h1>Wooly Meadows</h1>
-<p>A cozy sheep sorter. Not out yet.</p>
+page('index.html', 'Sheep Sort: Cozy Farm', 'home', f'''<h1>Sheep Sort</h1>
+<p>A small arcade game about sorting sheep. Not out yet.</p>
 <a class="button" href="/privacy/">{SHEEP}Privacy policy</a>''')

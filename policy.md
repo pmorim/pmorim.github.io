@@ -4,11 +4,11 @@ Last updated: 26 December 2026
 
 ## Short version
 
-Wooly Meadows has no account, no ads and no email sign-up. The first time you open it, the game asks if you want to share play data. If you press "Share", it sends a small amount of play data under a random ID. If you press "No thanks", it sends nothing. Only share if you're 16 or older.
+Sheep Sort has no account, no ads and no email sign-up. The first time you open it, the game asks if you want to share play data. If you press "Share", it sends a small amount of play data under a random ID. If you press "No thanks", it sends nothing. Only share if you're 16 or older.
 
 ## Who we are
 
-Wooly Meadows is made by Pedro Morim, in Portugal. In this policy, "we" means Pedro Morim, who decides what data the game collects and why. The law calls that the controller.
+Sheep Sort is made by Pedro Morim, in Portugal. In this policy, "we" means Pedro Morim, who decides what data the game collects and why. The law calls that the controller.
 
 A contact email will be here before the game is released.
 
@@ -71,7 +71,7 @@ The game is for people of 13 and older, and only people of 16 and older may shar
 
 ## Where you get the game
 
-You play or download Wooly Meadows on itch.io, which has its own privacy policy at <https://itch.io/docs/legal/privacy-policy>. We don't control what itch.io collects.
+You play or download Sheep Sort on itch.io, which has its own privacy policy at <https://itch.io/docs/legal/privacy-policy>. We don't control what itch.io collects.
 
 ## Changes
 
