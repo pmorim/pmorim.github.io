@@ -10,7 +10,7 @@ Sheep Sort has no account, no ads and no email sign-up. The first time you open 
 
 Sheep Sort is made by Pedro Morim, in Portugal. In this policy, "we" means Pedro Morim, who decides what data the game collects and why. The law calls that the controller.
 
-A contact email will be here before the game is released.
+Write to us at <sheep.sort@gmail.com>.
 
 ## What we collect, and only if you share
 
@@ -28,7 +28,7 @@ If the game crashes, it saves a report on your device and sends it the next time
 
 ## What we don't collect
 
-We don't collect your name, email, phone number, contacts, exact location, device model, advertising ID or anything you type. We don't build a profile of you, and we don't sell data.
+The game doesn't collect your name, email, phone number, contacts, exact location, device model, advertising ID or anything you type. We don't build a profile of you, and we don't sell data.
 
 The random ID exists only inside this game, and we don't match it with any other data. We never use it to contact you, show you ads or follow you into another app or website.
 
@@ -47,6 +47,12 @@ Some of PostHog's staff and suppliers are outside the EU and may have access to 
 - **On your device.** Data waiting to be sent is deleted once it's sent, or when you turn sharing off.
 - **At PostHog.** We keep data for 12 months, so we can compare a version with the one from a year before. PostHog then deletes it, and its backups can hold a copy for about two more weeks.
 
+## If you write to us
+
+We use your email address and what you write only to answer you. We delete your emails within 12 months of our last answer.
+
+Our address is a Gmail one, so Google handles your emails too and may store them outside the EU. It relies on the EU-US Data Privacy Framework and the EU's standard contract clauses. Google's privacy policy is at <https://policies.google.com/privacy>.
+
 ## Your choices
 
 - **Say no.** Press "No thanks" and the game sends nothing. It plays the same either way.
@@ -64,6 +70,8 @@ You can also complain to the data protection authority where you live. Ours is t
 ## Why the law allows this
 
 We collect play data, and keep the ID on your device, only with your consent (GDPR Article 6(1)(a) and the EU's ePrivacy rules). You can take it back at any time in Settings, under Privacy. That doesn't change what was lawful before you did.
+
+If you write to us, we use your email because we have a legitimate interest in answering you (Article 6(1)(f)), or because the law says we must when you use your rights (Article 6(1)(c)).
 
 ## Children
 

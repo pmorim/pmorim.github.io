@@ -10,6 +10,7 @@ BACK = '<a class="back" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria
 def inline(text):
     text = html.escape(text, quote=False)
     text = re.sub(r'&lt;(https?://([^&]+))&gt;', r'<a href="\1">\2</a>', text)
+    text = re.sub(r'&lt;([^&\s]+@[^&\s]+)&gt;', r'<a href="mailto:\1">\1</a>', text)
     text = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
     return re.sub(r'`(.+?)`', r'<code>\1</code>', text)
 
@@ -28,14 +29,14 @@ def blocks(text):
     return '\n'.join(block(part) for part in re.split(r'\n{2,}', text.strip()))
 
 
-def page(path, title, kind, body):
+def page(path, title, kind, body, robots='all'):
     target = ROOT / path
     target.parent.mkdir(exist_ok=True)
     target.write_text(f'''<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="{robots}">
 <meta name="theme-color" content="#e7edef">
 <title>{title}</title>
 <link rel="icon" href="/sheep.svg">
@@ -61,4 +62,5 @@ def policy():
 policy()
 page('index.html', 'Sheep Sort: Cozy Farm', 'home', f'''<h1>Sheep Sort</h1>
 <p>A small arcade game about sorting sheep. Not out yet.</p>
-<a class="button" href="/privacy/">{SHEEP}Privacy policy</a>''')
+<a class="button" href="/privacy/">{SHEEP}Privacy policy</a>
+<a class="mail" href="mailto:sheep.sort@gmail.com">sheep.sort@gmail.com</a>''', robots='noindex')
