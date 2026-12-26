@@ -3,8 +3,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-SHEEP = '<div class="peek" aria-hidden="true"><img src="/sheep.svg" alt=""></div><img class="hooves" src="/hooves.svg" alt="" aria-hidden="true">'
-BACK = '<a class="back" href="/" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12.2C15 11.7 10 12 5 12M11.5 5.2C9.5 7.6 7.2 9.8 4.8 12C7.3 14 9.7 16.3 11.8 18.9"/></svg></a>'
+SHEEP = '<div class="peek" aria-hidden="true"><img src="{root}sheep.svg" alt=""></div><img class="hooves" src="{root}hooves.svg" alt="" aria-hidden="true">'
+BACK = '<a class="back" href="{root}" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12.2C15 11.7 10 12 5 12M11.5 5.2C9.5 7.6 7.2 9.8 4.8 12C7.3 14 9.7 16.3 11.8 18.9"/></svg></a>'
 
 
 def inline(text):
@@ -30,6 +30,8 @@ def blocks(text):
 
 
 def page(path, title, kind, body, robots='all'):
+    root = '../' * path.count('/')
+    body = body.replace('{root}', root)
     target = ROOT / path
     target.parent.mkdir(exist_ok=True)
     target.write_text(f'''<!doctype html>
@@ -39,9 +41,9 @@ def page(path, title, kind, body, robots='all'):
 <meta name="robots" content="{robots}">
 <meta name="theme-color" content="#e7edef">
 <title>{title}</title>
-<link rel="icon" href="/sheep.svg">
-<link rel="preload" href="/shantell-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="{root}sheep.svg">
+<link rel="preload" href="{root}shantell-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{root}style.css">
 <main class="{kind}">
 {body}
 </main>
@@ -62,5 +64,5 @@ def policy():
 policy()
 page('index.html', 'Sheep Sort: Cozy Farm', 'home', f'''<h1>Sheep Sort</h1>
 <p>A small arcade game about sorting sheep. Not out yet.</p>
-<a class="button" href="/privacy/">{SHEEP}Privacy policy</a>
+<a class="button" href="privacy/">{SHEEP}Privacy policy</a>
 <a class="mail" href="mailto:sheep.sort@gmail.com">sheep.sort@gmail.com</a>''', robots='noindex')

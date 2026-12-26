@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Shantell Sans";
-  src: url(/shantell-sans.woff2) format("woff2");
+  src: url(shantell-sans.woff2) format("woff2");
   font-weight: 400 800;
   font-display: swap;
 }
@@ -19,7 +19,7 @@
   box-sizing: border-box;
 }
 html {
-  background: url(/grain.webp) 0 0 / 200px, url(/clouds.svg) 50% 0 / 720px, var(--cloud);
+  background: url(grain.webp) 0 0 / 200px, url(clouds.svg) 50% 0 / 720px, var(--cloud);
   color: var(--ink);
   font: 500 1.0625rem/1.55 "Shantell Sans", ui-rounded, system-ui, sans-serif;
   text-size-adjust: 100%;
@@ -95,7 +95,7 @@ h2 {
 .button,
 .back {
   position: relative;
-  background: url(/grain.webp) 0 0 / 200px, var(--paper);
+  background: url(grain.webp) 0 0 / 200px, var(--paper);
   border-radius: 18px;
   box-shadow: 5px 5px 0 var(--shadow);
 }
@@ -106,7 +106,7 @@ h2 {
   position: absolute;
   inset: -6px;
   border: 32px solid transparent;
-  border-image: url(/card.svg) 32 round;
+  border-image: url(card.svg) 32 round;
   z-index: 1;
   pointer-events: none;
 }
@@ -117,10 +117,10 @@ h2 {
 .button::before,
 .back::before {
   border: 0;
-  background: url(/button.svg) 0 0 / 100% 100%;
+  background: url(button.svg) 0 0 / 100% 100%;
 }
 .back::before {
-  background-image: url(/back.svg);
+  background-image: url(back.svg);
 }
 .card {
   padding: 1.25rem 1.375rem;
